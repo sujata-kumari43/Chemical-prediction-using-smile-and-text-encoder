@@ -11,9 +11,6 @@ st.set_page_config(
 )
 
 
-st.write("🔍 DEBUG PAGE LOADED")
-st.write("SMILES RECEIVED:", st.session_state.get("smiles"))
-st.write("SOURCE:", st.session_state.get("source"))
 
 
 
@@ -153,8 +150,7 @@ if st.button("Predict Chemical Properties", type="primary"):
         st.stop()
 
     # ---------------- DEBUG ----------------
-    st.write("DEBUG SMILES:", smiles)
-    st.write("SOURCE:", source)
+   
 
     # ---------------- STORE ----------------
     st.session_state.smiles = smiles
