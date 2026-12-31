@@ -4,3 +4,4 @@ pandas
 rdkit
 stmol
 py3Dmol
+ipywidgets
