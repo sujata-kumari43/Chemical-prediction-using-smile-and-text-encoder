@@ -175,21 +175,7 @@ def get_molecule_data(smiles_str):
 mol_data = get_molecule_data(smiles)
 @st.cache_data(show_spinner=False)
 def get_model_prediction(smiles_str):
-    try:
-        response = requests.post(
-            "http://127.0.0.1:5000/predict",
-            json={"smiles": smiles_str},
-            timeout=10
-        )
-
-        if response.status_code == 200:
-            return response.json()
-        else:
-            return {"error": f"API Error {response.status_code}"}
-
-    except Exception as e:
-        return {"error": str(e)}
-
+    return {"error": "Toxicity model is being retrained. RDKit properties below are live."}
 
 # Simulated AI Inference Effect
 if "scanned" not in st.session_state:
